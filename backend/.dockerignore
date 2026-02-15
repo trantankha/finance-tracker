@@ -1,0 +1,65 @@
+# Ignore Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Ignore environment files
+.env
+.env.local
+.env.*.local
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Ignore alembic migrations cache
+alembic/__pycache__/
+alembic/versions/__pycache__/
+
+# Ignore Docker files
+Dockerfile
+docker-compose*.yml
+.dockerignore
+
+# Ignore Git
+.git/
+.gitignore
+
+# Ignore documentation
+*.md
+README*
+docs/
+
+# Ignore test files (optional, comment out if you run tests in Docker)
+tests/
+test_*.py
+*_test.py

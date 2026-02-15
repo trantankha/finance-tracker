@@ -1,0 +1,15 @@
+from typing import Any
+from fastapi import APIRouter, Depends
+from app.modules.users import models, schemas
+from app.core import deps
+
+router = APIRouter()
+
+@router.get("/me", response_model=schemas.User)
+async def read_users_me(
+    current_user: models.User = Depends(deps.get_current_active_user),
+) -> Any:
+    """
+    Get current user.
+    """
+    return current_user
